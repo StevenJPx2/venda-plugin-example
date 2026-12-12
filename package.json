@@ -1,0 +1,17 @@
+{
+  "name": "venda-plugin-example",
+  "version": "0.1.0",
+  "description": "A Venda admin plugin that uses each slot once. Venda installs it from GitHub to check its plugin API from outside its own repository.",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": [
+    "src"
+  ],
+  "peerDependencies": {
+    "@venda/admin": "*",
+    "vue": "^3.5.0"
+  }
+}
