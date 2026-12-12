@@ -12,6 +12,7 @@
   ],
   "peerDependencies": {
     "@venda/admin": "*",
+    "@venda/contract": "*",
     "vue": "^3.5.0"
   }
 }
