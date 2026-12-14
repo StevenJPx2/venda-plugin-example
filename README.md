@@ -6,6 +6,7 @@ A [Venda](https://github.com/StevenJPx2/venda) admin plugin that uses each slot 
 - an entry action, **Copy slug**
 - an editor panel, **Fields filled**
 - a block, **Aside** (`<Aside title="…">…</Aside>` in files)
+- a media source, **Colour swatch**, in the media library's Add menu
 
 Venda installs it from this repository to check that its plugin API works from outside its own code.
 

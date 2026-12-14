@@ -39,5 +39,13 @@ export default {
       props: { title: '' },
       load: () => import('./AsideBlock.vue')
     }
+  ],
+  mediaSources: [
+    {
+      id: 'example.swatch',
+      label: 'Colour swatch',
+      icon: 'i-lucide-palette',
+      load: () => import('./SwatchSource.vue')
+    }
   ]
 } satisfies AdminPlugin;
